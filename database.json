@@ -1,0 +1,40 @@
+{
+  "users": {
+    "967781818508@s.whatsapp.net": {
+      "name": "N",
+      "balance": 500,
+      "bank": 0,
+      "bankAccount": null,
+      "lastSalary": 0,
+      "lastInvest": 0,
+      "inventory": {}
+    }
+  },
+  "games": {
+    "253390672146452@lid": {
+      "type": "xo",
+      "player1": "967781818508@s.whatsapp.net",
+      "player2": null,
+      "board": [
+        "⬜",
+        "⬜",
+        "⬜",
+        "⬜",
+        "⬜",
+        "⬜",
+        "⬜",
+        "⬜",
+        "⬜"
+      ],
+      "turn": "967781818508@s.whatsapp.net",
+      "status": "waiting"
+    }
+  },
+  "settings": {
+    "status": true,
+    "elite": [
+      "253390672146452@lid"
+    ],
+    "disabledGroups": []
+  }
+}
